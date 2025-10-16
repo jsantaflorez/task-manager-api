@@ -2,16 +2,17 @@
 
 A simple RESTful API for managing tasks, built with **Spring Boot**, **Java 17**, and **MySQL**.
 
-This project demonstrates clean architecture, proper layering (Controller → Service → Repository), validation, and exception handling. It can be used as a base for larger applications or as part of a developer portfolio.
+This project demonstrates clean architecture, proper layering (Controller → Service → Repository), validation, and exception handling.  
+It can be used as a base for larger applications or as part of a developer portfolio.
 
 ---
 
 ## 🧠 Features
-- Create, read, update, and delete tasks
-- Status management (Pending, In Progress, Completed)
-- Validation and error handling
-- RESTful design following best practices
-- Ready to deploy on Render or Railway
+- Create, read, update, and delete tasks  
+- Status management (Pending, In Progress, Completed)  
+- Validation and error handling  
+- RESTful design following best practices  
+- Ready to deploy on Render or Railway  
 
 ---
 
@@ -20,17 +21,18 @@ This project demonstrates clean architecture, proper layering (Controller → Se
 - Spring Boot 3.x  
 - Spring Web / Spring Data JPA  
 - MySQL 8  
-- Gradle or Maven (depending on your setup)
+- Gradle or Maven  
 
 ---
 
 ## 🚀 How to Run
+
 ```bash
 # Clone this repository
-git clone https://github.com/jsantaflorez/task-manager.git
+git clone https://github.com/jsantaflorez/task-manager-api.git
 
 # Navigate to the project folder
-cd task-manager
+cd task-manager-api
 
 # Run the application
 ./gradlew bootRun
@@ -38,6 +40,30 @@ cd task-manager
 
 The application will start at:  
 **http://localhost:8080**
+
+---
+
+## ⚙️ Configure the Database
+
+By default, the application expects a MySQL database running on:
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3306/task_manager_db
+spring.datasource.username=your-username
+spring.datasource.password=your-password
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+```
+
+⚠️ **Note:** In my local environment I use the following settings instead:
+
+```properties
+spring.datasource.url=jdbc:mysql://localhost:3307/task_manager_db
+spring.datasource.username=developer
+spring.datasource.password=developer
+```
+
+Make sure to adjust these settings in your `application.properties` file.
 
 ---
 
@@ -54,7 +80,8 @@ The application will start at:
 ---
 
 ## 👨‍💻 Author
-**Gabriel Suárez**  
+
+**Jaime Santa**  
 [Workana Profile](#) • [GitHub](https://github.com/jsantaflorez)
 
 ---
